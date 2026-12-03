@@ -1,0 +1,9 @@
+[theme]
+base = "dark"
+backgroundColor = "#10161C"
+secondaryBackgroundColor = "#171F28"
+textColor = "#DDE5EC"
+primaryColor = "#5DB5A4"
+
+[server]
+fileUploadEnabled = true
