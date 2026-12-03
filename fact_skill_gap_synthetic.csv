@@ -1,0 +1,83 @@
+role_key,skill_key,cohort_type,total_candidates,total_jobs,market_demand_pct,talent_supply_pct,skill_gap_pct,avg_readiness,has_job_data,measured,gap_status_label
+5,79,synthetic,172,127,76.38,52.91,23.47,3.35,True,True,demand higher than supply
+5,102,synthetic,172,127,50.39,27.33,23.06,3.17,True,True,demand higher than supply
+6,96,synthetic,182,51,76.47,58.79,17.68,3.4,True,True,demand higher than supply
+6,79,synthetic,182,51,70.59,62.09,8.5,3.28,True,True,demand higher than supply
+1,79,synthetic,173,1003,56.13,56.65,-0.52,3.32,True,True,supply equal to or higher than demand
+1,19,synthetic,173,1003,26.92,34.68,-7.76,3.15,True,True,supply equal to or higher than demand
+5,96,synthetic,172,127,48.03,57.56,-9.53,3.23,True,True,supply equal to or higher than demand
+5,98,synthetic,172,127,51.97,62.21,-10.24,3.21,True,True,supply equal to or higher than demand
+19,45,synthetic,137,0,0.0,10.95,,3.07,False,True,skill held by students but not demanded in this role
+6,19,synthetic,182,51,21.57,34.62,-13.05,3.13,True,True,supply equal to or higher than demand
+1,102,synthetic,173,1003,22.13,36.42,-14.29,3.33,True,True,supply equal to or higher than demand
+1,72,synthetic,173,1003,21.54,36.42,-14.88,3.19,True,True,supply equal to or higher than demand
+5,19,synthetic,172,127,18.11,33.72,-15.61,2.88,True,True,supply equal to or higher than demand
+6,72,synthetic,182,51,15.69,32.97,-17.28,3.02,True,True,supply equal to or higher than demand
+5,72,synthetic,172,127,15.75,36.63,-20.88,3.13,True,True,supply equal to or higher than demand
+6,102,synthetic,182,51,13.73,34.62,-20.89,3.3,True,True,supply equal to or higher than demand
+4,39,synthetic,40,0,0.0,25.0,,2.9,False,True,skill held by students but not demanded in this role
+3,19,synthetic,112,0,0.0,28.57,,3.47,False,True,skill held by students but not demanded in this role
+3,102,synthetic,112,0,0.0,29.46,,3.03,False,True,skill held by students but not demanded in this role
+19,102,synthetic,137,0,0.0,32.12,,3.02,False,True,skill held by students but not demanded in this role
+7,72,synthetic,28,0,0.0,32.14,,3.44,False,True,skill held by students but not demanded in this role
+4,102,synthetic,40,0,0.0,32.5,,2.85,False,True,skill held by students but not demanded in this role
+19,39,synthetic,137,0,0.0,32.85,,3.02,False,True,skill held by students but not demanded in this role
+5,70,synthetic,172,127,37.8,70.93,-33.13,3.19,True,True,supply equal to or higher than demand
+11,102,synthetic,103,0,0.0,33.98,,3.06,False,True,skill held by students but not demanded in this role
+4,19,synthetic,40,0,0.0,35.0,,2.71,False,True,skill held by students but not demanded in this role
+6,43,synthetic,182,51,27.45,63.74,-36.29,3.31,True,True,supply equal to or higher than demand
+3,39,synthetic,112,0,0.0,36.61,,3.32,False,True,skill held by students but not demanded in this role
+6,16,synthetic,182,51,27.45,64.29,-36.84,3.33,True,True,supply equal to or higher than demand
+19,19,synthetic,137,0,0.0,37.23,,2.8,False,True,skill held by students but not demanded in this role
+3,72,synthetic,112,0,0.0,37.5,,2.95,False,True,skill held by students but not demanded in this role
+1,39,synthetic,173,0,0.0,37.57,,3.12,False,True,skill held by students but not demanded in this role
+6,39,synthetic,182,0,0.0,37.91,,3.12,False,True,skill held by students but not demanded in this role
+16,19,synthetic,36,0,0.0,38.89,,2.93,False,True,skill held by students but not demanded in this role
+11,39,synthetic,103,0,0.0,39.81,,3.0,False,True,skill held by students but not demanded in this role
+1,43,synthetic,173,1003,19.14,58.96,-39.82,3.3,True,True,supply equal to or higher than demand
+1,98,synthetic,173,1003,20.94,61.85,-40.91,3.27,True,True,supply equal to or higher than demand
+17,19,synthetic,17,0,0.0,41.18,,3.0,False,True,skill held by students but not demanded in this role
+17,53,synthetic,17,0,0.0,41.18,,3.57,False,True,skill held by students but not demanded in this role
+19,79,synthetic,137,0,0.0,41.61,,3.11,False,True,skill held by students but not demanded in this role
+7,59,synthetic,28,0,,,,3.5,False,False,not_measured (not in the form)
+6,53,synthetic,182,51,23.53,67.58,-44.05,3.29,True,True,supply equal to or higher than demand
+17,102,synthetic,17,0,0.0,47.06,,2.75,False,True,skill held by students but not demanded in this role
+17,79,synthetic,17,0,0.0,47.06,,2.25,False,True,skill held by students but not demanded in this role
+17,39,synthetic,17,0,0.0,47.06,,3.0,False,True,skill held by students but not demanded in this role
+1,53,synthetic,173,1003,21.64,68.79,-47.15,3.32,True,True,supply equal to or higher than demand
+16,39,synthetic,36,0,0.0,47.22,,3.35,False,True,skill held by students but not demanded in this role
+16,102,synthetic,36,0,0.0,47.22,,2.88,False,True,skill held by students but not demanded in this role
+19,49,synthetic,137,0,0.0,47.45,,3.18,False,True,skill held by students but not demanded in this role
+1,58,synthetic,173,1003,12.66,63.01,-50.35,3.18,True,True,supply equal to or higher than demand
+19,48,synthetic,137,0,0.0,54.01,,3.19,False,True,skill held by students but not demanded in this role
+4,43,synthetic,40,0,0.0,55.0,,2.5,False,True,skill held by students but not demanded in this role
+3,96,synthetic,112,0,0.0,55.36,,3.32,False,True,skill held by students but not demanded in this role
+4,79,synthetic,40,0,0.0,57.5,,2.96,False,True,skill held by students but not demanded in this role
+11,45,synthetic,103,0,0.0,59.22,,3.1,False,True,skill held by students but not demanded in this role
+11,49,synthetic,103,0,0.0,59.22,,3.1,False,True,skill held by students but not demanded in this role
+3,43,synthetic,112,0,0.0,59.82,,3.34,False,True,skill held by students but not demanded in this role
+6,25,synthetic,182,0,0.0,60.44,,3.47,False,True,skill held by students but not demanded in this role
+1,25,synthetic,173,1003,6.08,67.63,-61.55,3.36,True,True,supply equal to or higher than demand
+5,25,synthetic,172,0,0.0,61.63,,3.23,False,True,skill held by students but not demanded in this role
+19,43,synthetic,137,0,0.0,62.04,,3.12,False,True,skill held by students but not demanded in this role
+16,43,synthetic,36,0,0.0,63.89,,3.0,False,True,skill held by students but not demanded in this role
+16,72,synthetic,36,0,0.0,63.89,,3.0,False,True,skill held by students but not demanded in this role
+16,48,synthetic,36,0,0.0,63.89,,3.22,False,True,skill held by students but not demanded in this role
+3,48,synthetic,112,0,0.0,64.29,,3.26,False,True,skill held by students but not demanded in this role
+7,71,synthetic,28,0,0.0,64.29,,3.33,False,True,skill held by students but not demanded in this role
+7,102,synthetic,28,0,0.0,64.29,,3.17,False,True,skill held by students but not demanded in this role
+19,96,synthetic,137,0,0.0,65.69,,3.23,False,True,skill held by students but not demanded in this role
+11,43,synthetic,103,0,0.0,66.02,,2.97,False,True,skill held by students but not demanded in this role
+3,49,synthetic,112,0,0.0,66.07,,3.27,False,True,skill held by students but not demanded in this role
+3,53,synthetic,112,0,0.0,66.96,,3.37,False,True,skill held by students but not demanded in this role
+19,72,synthetic,137,0,0.0,69.34,,3.06,False,True,skill held by students but not demanded in this role
+4,53,synthetic,40,0,0.0,70.0,,2.82,False,True,skill held by students but not demanded in this role
+3,79,synthetic,112,0,0.0,70.54,,3.3,False,True,skill held by students but not demanded in this role
+17,72,synthetic,17,0,0.0,70.59,,2.92,False,True,skill held by students but not demanded in this role
+7,39,synthetic,28,0,0.0,71.43,,3.35,False,True,skill held by students but not demanded in this role
+16,45,synthetic,36,0,0.0,72.22,,3.0,False,True,skill held by students but not demanded in this role
+5,39,synthetic,172,0,0.0,75.0,,3.07,False,True,skill held by students but not demanded in this role
+7,19,synthetic,28,0,0.0,75.0,,3.33,False,True,skill held by students but not demanded in this role
+11,72,synthetic,103,0,0.0,76.7,,2.95,False,True,skill held by students but not demanded in this role
+11,19,synthetic,103,0,0.0,76.7,,2.96,False,True,skill held by students but not demanded in this role
+4,72,synthetic,40,0,0.0,77.5,,2.68,False,True,skill held by students but not demanded in this role

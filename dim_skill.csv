@@ -1,0 +1,110 @@
+skill_key,skill_name
+1,3d max
+2,advanced statistics
+3,agile
+4,ai literacy
+5,ai policy
+6,airflow
+7,api
+8,auditing
+9,autocad
+10,autogen
+11,bert
+12,business analysis
+13,c++
+14,causal inference
+15,ci/cd
+16,cloud
+17,cloud (aws/gcp/azure)
+18,cnns
+19,communication
+20,computer vision
+21,control systems
+22,cuda
+23,customer service
+24,cybersecurity
+25,data analysis
+26,dbt
+27,deep learning
+28,dental assistant
+29,deployment
+30,diffusion models
+31,distributed systems
+32,docker
+33,documentation
+34,embeddings
+35,enterprise architecture
+36,ethics frameworks
+37,etl
+38,eu ai act
+39,excel
+40,feature stores
+41,fine-tuning
+42,genai apis
+43,git
+44,gpu computing
+45,html/css
+46,hugging face
+47,image processing
+48,java
+49,javascript
+50,kubernetes
+51,langchain
+52,legal knowledge
+53,linux
+54,llm apis
+55,llm fine-tuning
+56,llm integration
+57,llms
+58,machine learning
+59,marketing
+60,mathematics
+61,ml algorithms
+62,ml security
+63,mlflow
+64,monitoring
+65,networking
+66,neural networks
+67,nlp
+68,opencv
+69,planning systems
+70,power bi
+71,presentation
+72,problem solving
+73,product strategy
+74,project management
+75,prompt design
+76,prompt engineering
+77,proxmox virtualization
+78,publishing
+79,python
+80,pytorch
+81,rag
+82,red teaming
+83,research
+84,risk analysis
+85,risk assessment
+86,risk management
+87,ros
+88,sales
+89,scikit-learn
+90,search systems
+91,seo & geo
+92,simulation
+93,sketchup
+94,soc & dfir
+95,spark
+96,sql
+97,stakeholder mgmt
+98,statistics
+99,storage
+100,system administration
+101,system design
+102,teamwork
+103,tensorflow
+104,testing
+105,text processing
+106,tool use
+107,transformers
+108,vector dbs
+109,vision-language models

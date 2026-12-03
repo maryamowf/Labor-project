@@ -1,0 +1,10 @@
+dataset_name,layer_or_domain,row_count,notes,logged_at
+fact_market_demand,Star Schema (fact),2044,"Aggregated rows across 17 roles and 3 markets (Egypt, Arab region (non-Egypt), Global (AI Jobs)); no salary; 4 student roles (Backend, Frontend, Network, QA) have no job postings in the source classification",2026-12-01 20:29:50.501866
+fact_role_skills,Star Schema (fact),142,"Cleaned skill rows with recomputed market_demand_pct; covers 6 of 17 roles with job data (AI / ML Engineer, Data Analyst & Science, Data Engineer, Engineering, Design Media & Marketing, Healthcare); other roles have no skill data (not zero demand); no salary",2026-12-01 20:29:50.501866
+fact_talent_cohort,Star Schema (fact),218,"Aggregated cohort rows (real=53, synthetic=1000, total=1053 talent); 59 valid responses before exclusions, 6 excluded (unclear/empty role), Other excluded in cohort view; 1 null in sample_biggest_challenges handled in UI",2026-12-01 20:29:50.501866
+fact_skill_gap_real,Star Schema (fact),160,Full-outer skill gap rows for real cohort; measured prioritized over total_jobs=0; skill_gap_pct = market_demand_pct - talent_supply_pct where valid (else null); row count change vs prior 270 documented,2026-12-01 20:29:50.501866
+fact_skill_gap_synthetic,Star Schema (fact),82,Full-outer skill gap rows for synthetic cohort; kept separate from real; measured prioritized over total_jobs=0; skill_gap_pct = market_demand_pct - talent_supply_pct where valid (else null); row count change vs prior 198 documented,2026-12-01 20:29:50.501866
+dim_role,Star Schema (dimension),21,"21 roles; 17 have job data, 4 are student-only",2026-12-01 20:29:50.501866
+dim_skill,Star Schema (dimension),109,"109 skills; ""cloud"" and ""cloud (aws/gcp/azure)"" are still separate",2026-12-01 20:29:50.501866
+dim_market_source,Star Schema (dimension),887,source x country x location x market,2026-12-01 20:29:50.501866
+dim_cohort,Star Schema (dimension),43,11 real + 32 synthetic cohorts (governorate x skill level),2026-12-01 20:29:50.501866

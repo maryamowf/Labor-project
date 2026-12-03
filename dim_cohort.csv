@@ -1,0 +1,44 @@
+cohort_key,cohort_type,is_synthetic,governorate,skill_level
+1,real,False,Alexandria,Intermediate
+2,real,False,Cairo,Beginner
+3,real,False,Cairo,Intermediate
+4,real,False,Dakahlia,Advanced
+5,real,False,Dakahlia,Beginner
+6,real,False,Dakahlia,Intermediate
+7,real,False,Gharbia,Advanced
+8,real,False,Gharbia,Beginner
+9,real,False,Gharbia,Intermediate
+10,real,False,Giza,Intermediate
+11,real,False,Qena,Beginner
+12,synthetic,True,Alexandria,Advanced
+13,synthetic,True,Alexandria,Beginner
+14,synthetic,True,Alexandria,Intermediate
+15,synthetic,True,Cairo,Advanced
+16,synthetic,True,Cairo,Beginner
+17,synthetic,True,Cairo,Intermediate
+18,synthetic,True,Dakahlia,Advanced
+19,synthetic,True,Dakahlia,Beginner
+20,synthetic,True,Dakahlia,Intermediate
+21,synthetic,True,Damietta,Advanced
+22,synthetic,True,Damietta,Beginner
+23,synthetic,True,Damietta,Intermediate
+24,synthetic,True,Gharbia,Advanced
+25,synthetic,True,Gharbia,Beginner
+26,synthetic,True,Gharbia,Intermediate
+27,synthetic,True,Giza,Advanced
+28,synthetic,True,Giza,Beginner
+29,synthetic,True,Giza,Intermediate
+30,synthetic,True,Port Said,Advanced
+31,synthetic,True,Port Said,Beginner
+32,synthetic,True,Port Said,Intermediate
+33,synthetic,True,Qalyubia,Advanced
+34,synthetic,True,Qalyubia,Beginner
+35,synthetic,True,Qalyubia,Intermediate
+36,synthetic,True,Qena,Beginner
+37,synthetic,True,Qena,Intermediate
+38,synthetic,True,Sharqia,Advanced
+39,synthetic,True,Sharqia,Beginner
+40,synthetic,True,Sharqia,Intermediate
+41,synthetic,True,Sohag,Advanced
+42,synthetic,True,Sohag,Beginner
+43,synthetic,True,Sohag,Intermediate
