@@ -25,7 +25,9 @@ import plotly.graph_objects as go
 import streamlit as st
 import streamlit.components.v1 as components
 
-DATA = Path(__file__).parent / "data"
+_HERE = Path(__file__).parent
+# CSVs live in ./data (recommended). If they were uploaded next to app.py instead, use that folder.
+DATA = _HERE / "data" if (_HERE / "data").is_dir() else _HERE
 
 st.set_page_config(
     page_title="Labor Market Intelligence",
@@ -523,7 +525,7 @@ gap_syn = with_skill(with_role(raw["fact_skill_gap_synthetic"], "fact_skill_gap_
 dq = raw["data_quality_log"]
 
 S_UNMEAS = "Supply unknown - skill not in the survey form"
-S_NODATA = "Demand unknown - skill not listed in job data"
+S_NODATA = "Demand unknown - role has no job data"
 S_POS = "Demand higher than supply"
 S_NEG = "Supply equal to or higher than demand"
 STATUS_COLOR = {S_POS: CORAL, S_NEG: SAGE, S_NODATA: SAND, S_UNMEAS: "#7B8A9A"}
@@ -951,17 +953,16 @@ with tabs[2]:
         st.caption("Supply is unknown (NULL), not zero - the form had no option for these skills. "
                    "Demand shown comes from fact_role_skills when the role has skill data, otherwise N/A.")
 
-    with st.expander("Skills students hold where demand is unknown"):
+    with st.expander("Skills students hold in roles that have no job data"):
         held = gap[gap["status"] == S_NODATA]
         summ = (
             held.groupby("role").agg(skills=("skill", "nunique"), students=("total_candidates", "max"))
             .reset_index().sort_values("students", ascending=False)
         )
         show_df(summ)
-        st.caption("Demand is unknown for these skills: either the role has no skill data at all, or the skill is not listed "
-                   "for the role in fact_role_skills. No gap can be computed. This is a data gap, not evidence that the "
-                   "market does not need the skill. The source label for these rows reads 'not demanded in this role'; "
-                   "the dashboard shows it as unknown.")
+        st.caption("Demand is unknown for these roles (no job data), so no gap can be computed. "
+                   "This is a data gap, not evidence that the market does not need the skill. "
+                   "The source label for these rows reads 'not demanded in this role'; the dashboard shows it as unknown.")
 
     with st.expander("Full audit table"):
         audit = gap[["role", "skill", "total_candidates", "total_jobs", "market_demand_pct",
@@ -1057,12 +1058,8 @@ with tabs[4]:
     )
     log_rows = dict(zip(dq["dataset_name"].astype(str), pd.to_numeric(dq["row_count"], errors="coerce")))
     log_notes = dict(zip(dq["dataset_name"].astype(str), dq["notes"].astype(str)))
-    _alias = {v: k for k, v in LOG_NAME.items()}  # accept both star names and old gold_* names
 
-    def _log(d, name, default=None):
-        return d.get(name, d.get(LOG_NAME.get(name, name), d.get(_alias.get(name, name), default)))
-
-    talent_note = _log(log_notes, "fact_talent_cohort", "")
+    talent_note = log_notes.get("gold_talent_by_cohort", "")
     mm = re.search(r"(\d+)\s+valid responses before exclusions,\s*(\d+)\s+excluded", talent_note)
     valid_resp = int(mm.group(1)) if mm else None
     excluded_resp = int(mm.group(2)) if mm else None
@@ -1080,7 +1077,7 @@ with tabs[4]:
     for name in SCHEMA:
         df_ = raw[name]
         rk = int(df_["role_key"].nunique()) if "role_key" in df_.columns else None
-        lg = _log(log_rows, name)
+        lg = log_rows.get(LOG_NAME.get(name, name))
         rows.append({
             "Table": name, "Grain": SCHEMA[name][1], "Source": "uploaded" if name in overrides else "default file",
             "Rows (loaded)": len(df_), "Rows (logged)": None if lg is None or pd.isna(lg) else int(lg),
@@ -1092,7 +1089,7 @@ with tabs[4]:
     show_df(t)
     source_tag("Row counts are computed from the loaded files and compared with data_quality_log where it has an entry.")
 
-    log_cov = re.search(r"covers\s+(\d+)\s+of\s+(\d+)\s+roles", _log(log_notes, "fact_role_skills", ""))
+    log_cov = re.search(r"covers\s+(\d+)\s+of\s+(\d+)\s+roles", log_notes.get("gold_role_skills", ""))
     if log_cov and int(log_cov.group(1)) != n_covered:
         note(
             f"<b>Check this:</b> <code>data_quality_log</code> says the skills table covers {log_cov.group(1)} of "
